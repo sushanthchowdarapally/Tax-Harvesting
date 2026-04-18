@@ -1,0 +1,185 @@
+.tableContainer {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.tableHeader {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.selectedCount {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  background: var(--bg-surface-hover);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-lg);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.th {
+  text-align: right;
+  padding: 1rem 1.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.thSortable {
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s;
+}
+
+.thSortable:hover {
+  color: var(--text-primary);
+}
+
+.sortIcon {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-left: 0.25rem;
+  opacity: 0.5;
+}
+
+.thSortable:hover .sortIcon {
+  opacity: 1;
+}
+
+.thCheckbox, .tdCheckbox {
+  width: 48px;
+  text-align: center !important;
+  padding-left: 1.5rem !important;
+  padding-right: 0.5rem !important;
+}
+
+.checkbox {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent-primary);
+}
+
+.tr {
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.2s;
+}
+
+.tr:last-child {
+  border-bottom: none;
+}
+
+.tr.selectedRow {
+  background-color: rgba(37, 99, 235, 0.03);
+}
+
+.tr:hover {
+  background-color: var(--bg-surface-hover);
+}
+
+.td {
+  padding: 1rem 1.5rem;
+  text-align: right;
+  vertical-align: middle;
+}
+
+.tdLeft {
+  text-align: left;
+}
+
+.assetInfo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.assetIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--bg-surface-hover);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: var(--accent-primary);
+  border: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.assetDetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.assetSymbol {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.assetName {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.value {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.subValue {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  margin-top: 0.25rem;
+  display: block;
+}
+
+.gainLoss {
+  font-weight: 600;
+}
+
+.positive {
+  color: var(--status-success);
+}
+
+.negative {
+  color: var(--status-danger);
+}
+
+.lossHighlight {
+  background-color: var(--status-danger-bg);
+  color: var(--status-danger);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-md);
+  display: inline-block;
+}
+
+.statusBadge {
+  display: inline-flex;
+  padding: 0.25rem 0.5rem;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: var(--status-success-bg);
+  color: var(--status-success);
+  align-items: center;
+  gap: 0.25rem;
+}

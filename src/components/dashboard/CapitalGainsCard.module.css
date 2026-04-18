@@ -1,0 +1,91 @@
+.card {
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.preHarvest {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.afterHarvest {
+  background: #2f7aeb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+  box-shadow: 0 10px 25px -5px rgba(47, 122, 235, 0.4);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.tableBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  align-items: center;
+}
+
+.rowHighlight {
+  margin-top: 0.5rem;
+}
+
+.colLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.colHeader {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: right;
+  opacity: 0.8;
+}
+
+.colValue {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.footerRow {
+  margin-top: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.preHarvest .footerRow {
+  border-top: 1px solid var(--border-color);
+}
+
+.footerLabel {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.footerValue {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
